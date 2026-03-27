@@ -1,1 +1,3 @@
-# Chrome Extension
+# Remove the existing project;
+
+## new project coming soon...
